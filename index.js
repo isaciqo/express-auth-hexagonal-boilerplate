@@ -22,7 +22,7 @@ mongoose.connect('mongodb://localhost:27017/mydataBase', {
     console.error('Error connecting to MongoDB:', err);
 });
 app.use(cors({
-    origin: 'http://localhost:3000'
+    origin: 'https://simple-front-end-ochre.vercel.app'
 }));
 app.use(express.json());
 app.use('/users', userRoutes);

@@ -18,7 +18,7 @@ mongoose.connect('mongodb+srv://isaciqo42_db_user:w7cs5W275vrCU2jn@simplesoftwar
 app.use(express.json());
 app.use(scopePerRequest(container));
 app.use(cors({
-    origin: 'http://localhost:3000'
+    origin: 'https://simple-front-end-ochre.vercel.app'
 }));
 routerRegister(app, container);
 app.use(errorHandler);
