@@ -1,4 +1,4 @@
-const userRoutes = require('./user/UserRoutes');
+const userRoutes = require('./user/userRoutes');
 const calendarRoutes = require('./Calendar/CalendarRoutes');
 const validationMiddleware = require('../middlewares/validationMiddleware');
 
